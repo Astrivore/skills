@@ -5,6 +5,7 @@ license: MIT
 metadata:
   author: Astrivore
   version: "1.0.0"
+  description-en: 'Spec-Driven Development skill for coding agents: recommends next workflow steps, performs read-only acceptance verification, configures Arc doc paths, initializes AGENTS.md, authors Markdown specs/designs/ADRs, and breaks down handoff-ready tasks.'
 ---
 
 # Arc Spec
